@@ -11,10 +11,6 @@ URL_API = "https://api.weather.com/v2/pws/observations/current"
 def inicio():
 return "Servidor meteorológico en funcionamiento."
 
-TECNOLOGÍA E INGENIERÍA I · 1.o BACHILLERATO
-
-Proyecto: aplicación de la estación meteorológica
-
 @app.route("/api/estado")
 def estado():
 # La clave se guarda como variable privada en Render
